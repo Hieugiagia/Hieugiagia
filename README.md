@@ -3,7 +3,7 @@ Java & Spring Boot enthusiast · Backend-focused developer · Lifelong learner
 
 
 </div>👨‍💻 About me
-I'm Nguyen Gia Hieu, an Information Technology student at the University of Transport and Communications (UTH), Ho Chi Minh City, Vietnam.
+I'm Nguyen Gia Hieu, an Information Technology student at the University of Transport Ho Chi Minh City (UTH).
 
 I enjoy turning ideas into reliable backend services, designing RESTful APIs, and understanding how real-world software works under the hood.
 - 🎯 Career direction: Backend Developer → Software Engineer
